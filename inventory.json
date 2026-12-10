@@ -1,28 +1,10 @@
 {
   "dealership": "Go Richmond Kia",
-  "generated_at": "2026-11-18T16:48:33",
-  "vehicle_count": 418,
+  "generated_at": "2026-12-10T05:38:58",
+  "vehicle_count": 400,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
-    {
-      "name": "2006 Jeep Liberty WHOLESALE UNIT- NOT FOR RETAIL SALE",
-      "vin": "1J4GL58K06W170237",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/f43a4cae4362.html",
-      "year": 2006,
-      "make": "Jeep",
-      "model": "Liberty WHOLESALE UNIT- NOT FOR RETAIL SALE",
-      "condition": "used"
-    },
-    {
-      "name": "2012 Fiat 500 Sport",
-      "vin": "3C3CFFBR8CT113362",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/7591f4fa9342.html",
-      "year": 2012,
-      "make": "Fiat",
-      "model": "500 Sport",
-      "condition": "used"
-    },
     {
       "name": "2014 BMW 3 Series Sedan 320i xDrive - LOCAL - WELL MAINTAINED",
       "vin": "WBA3C3G5XENS72506",
@@ -31,29 +13,7 @@
       "make": "BMW",
       "model": "3 Series",
       "condition": "used",
-      "price": 12695.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 Honda CR-V EX-L",
-      "vin": "2HKRM4H78FH100167",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/c1ea02950412.html",
-      "year": 2015,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "used",
-      "price": 13995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 Mercedes-Benz E-Class Sedan WHOLESALE UNIT- NOT FOR RETAIL SALE",
-      "vin": "WDDHF6HB2FB104616",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/787c74e40756.html",
-      "year": 2015,
-      "make": "Mercedes-Benz",
-      "model": "E-Class",
-      "condition": "used",
-      "price": 19995.0,
+      "price": 11395.0,
       "price_currency": "CAD"
     },
     {
@@ -79,47 +39,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Kia Niro Hybrid EX",
-      "vin": "KNDCC3LC7H5062151",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/a790eddf76c0.html",
+      "name": "2017 Honda Civic Sedan EX",
+      "vin": "2HGFC2F86HH029537",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/733b26a13260.html",
       "year": 2017,
-      "make": "Kia",
-      "model": "Niro Hybrid",
+      "make": "Honda",
+      "model": "Civic",
       "condition": "used",
-      "price": 13911.0,
+      "price": 15998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2017 MINI 3 Door Cooper - MANUAL - NO ACCIDENTS - LOW MILEAGE - LOCAL",
-      "vin": "WMWXP5C36H2D71385",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/819ee45252b5.html",
+      "name": "2017 Toyota Corolla SE",
+      "vin": "2T1BURHE6HC832932",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/a3c590932e2e.html",
       "year": 2017,
-      "make": "MINI",
-      "model": "3 Door Cooper - MANUAL - NO ACCIDENTS - LOW MILEAGE - LOCAL",
+      "make": "Toyota",
+      "model": "Corolla",
       "condition": "used",
-      "price": 11895.0,
+      "price": 16509.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Mazda Mazda3 Sport GS",
-      "vin": "JM1BN1L73H1132121",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/de9f47b6948c.html",
-      "year": 2017,
-      "make": "Mazda",
-      "model": "Mazda3",
+      "name": "2019 Jeep Compass TRAILHAWK",
+      "vin": "3C4NJDDB8KT839826",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/e8e6442c52cf.html",
+      "year": 2019,
+      "make": "Jeep",
+      "model": "Compass",
       "condition": "used",
-      "price": 15995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Volkswagen Jetta Sedan Wolfsburg Edition",
-      "vin": "3VWDB7AJ4HM258121",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/4bf99cd923c9.html",
-      "year": 2017,
-      "make": "Volkswagen",
-      "model": "Jetta",
-      "condition": "used",
-      "price": 13911.0,
+      "price": 14809.0,
       "price_currency": "CAD"
     },
     {
@@ -145,69 +94,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Volkswagen Jetta Sedan EXECLINE -- MANUAL -- FULLY LOADED-- RARE CAR",
-      "vin": "3VW357BU2KM049107",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/76cd6142f3fc.html",
-      "year": 2019,
-      "make": "Volkswagen",
-      "model": "Jetta Sedan EXECLINE -- MANUAL -- FULLY LOADED-- RARE CAR",
-      "condition": "used",
-      "price": 15911.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Kia Soul EX",
+      "name": "2020 Kia Soul EX / low mileage/ no accidents/ local vehicle",
       "vin": "KNDJ33AU8L7039106",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/28a79ec2c530.html",
       "year": 2020,
       "make": "Kia",
       "model": "Soul",
       "condition": "used",
-      "price": 16211.0,
+      "price": 14998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Kia Soul EX",
-      "vin": "KNDJ33AU3L7077858",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/f83890187a7f.html",
-      "year": 2020,
-      "make": "Kia",
-      "model": "Soul",
-      "condition": "used",
-      "price": 16311.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Ford Escape SEL",
+      "name": "2021 Ford Escape SEL AWD/ GREAT ON GAS/ LOW MILEAGE/ NO ACCIDENTS/ LEATHER",
       "vin": "1FMCU9H64MUA60114",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/520ee8022044.html",
       "year": 2021,
       "make": "Ford",
-      "model": "Escape",
+      "model": "Escape SEL AWD/ GREAT ON GAS/ LOW MILEAGE/ NO ACCIDENTS/ LEATHER",
       "condition": "used",
-      "price": 22911.0,
+      "price": 21688.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Jeep Compass Altitude",
-      "vin": "3C4NJDEB4MT545177",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/76cd1b5721f4.html",
-      "year": 2021,
-      "make": "Jeep",
-      "model": "Compass",
-      "condition": "used",
-      "price": 18811.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Kia Forte Sedan GT",
+      "name": "2021 Kia Forte Sedan GT/ low mileage/ no accidents/ leather/ navigation / heated steering wheel",
       "vin": "3KPF44AC4ME321647",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/a454b6a5063a.html",
       "year": 2021,
       "make": "Kia",
-      "model": "Forte",
+      "model": "Forte Sedan GT/ low mileage/ no accidents/ leather/ navigation / heated steering wheel",
       "condition": "used",
-      "price": 21411.0,
+      "price": 20691.0,
       "price_currency": "CAD"
     },
     {
@@ -222,47 +138,47 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Mazda CX-5 GS upgrade - Low Kilometers - Well Kept!",
-      "vin": "JM3KFBCM1M1424229",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/97ac81038504.html",
+      "name": "2021 Nissan Rogue Platinum--RED ON BEIGE LEATHER- VERY RARE-- VERY LOW MILEAGE",
+      "vin": "JN8AT3DD7MW303116",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/93dea9031908.html",
       "year": 2021,
-      "make": "Mazda",
-      "model": "CX-5",
+      "make": "Nissan",
+      "model": "Rogue Platinum--RED ON BEIGE LEATHER- VERY RARE-- VERY LOW MILEAGE",
       "condition": "used",
-      "price": 27495.0,
+      "price": 24809.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Toyota Corolla LE / LOCAL VEHICLE / CLEAN!",
-      "vin": "5YFBPMBE0MP263394",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/3219afdcd53b.html",
-      "year": 2021,
-      "make": "Toyota",
-      "model": "Corolla",
+      "name": "2022 Ford Mustang Mach-E Premium",
+      "vin": "3FMTK3SU8NMA08260",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/962b08f69958.html",
+      "year": 2022,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
       "condition": "used",
-      "price": 20111.0,
+      "price": 37256.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Hyundai Kona Preferred",
+      "name": "2022 Hyundai Kona Preferred AWD / SUN&LEATHER PACKAGE / ALLOYS / AWD",
       "vin": "KM8K6CABXNU873145",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/9763336445ec.html",
       "year": 2022,
       "make": "Hyundai",
       "model": "Kona",
       "condition": "used",
-      "price": 18811.0,
+      "price": 18499.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Kia Carnival SX",
+      "name": "2022 Kia Carnival SX / ONE OWNER/  NO ACCIDENTS/ LOCAL VEHICLE / FULLY LOADED",
       "vin": "KNDNE5H3XN6173404",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/ee2c038f4807.html",
       "year": 2022,
       "make": "Kia",
       "model": "Carnival",
       "condition": "used",
-      "price": 37311.0,
+      "price": 34598.0,
       "price_currency": "CAD"
     },
     {
@@ -273,7 +189,7 @@
       "make": "Kia",
       "model": "Forte Sedan EX Premium/ LOW MILEAGE/ NO ACCIDENTS/ ALLOYS / BACK UP CAMERA",
       "condition": "used",
-      "price": 20795.0,
+      "price": 17999.0,
       "price_currency": "CAD"
     },
     {
@@ -285,17 +201,6 @@
       "model": "Soul EV EV PREMIUM/ ONE OWNER/ NO ACCIDENTS/ LEASE RETURN",
       "condition": "used",
       "price": 19311.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Kia Soul EV EV PREMIUM/ LEASE RETURN / BACK UP CAMERA/ HEATED STEERING WHEEL",
-      "vin": "KNDJ23A23N7028499",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/ef5e3d0bd544.html",
-      "year": 2022,
-      "make": "Kia",
-      "model": "Soul EV EV",
-      "condition": "used",
-      "price": 19511.0,
       "price_currency": "CAD"
     },
     {
@@ -365,28 +270,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Kia Soul EV EV PREMIUM / NO ACCIDENTS/ BACK UP CAMERA/ HEATED STEERING WHEEL",
-      "vin": "KNDJ23A25N7024115",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/e447fca343a4.html",
-      "year": 2022,
-      "make": "Kia",
-      "model": "Soul EV EV",
-      "condition": "used",
-      "price": 21695.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Kia Soul EV EV Limited",
-      "vin": "KNDJ33A11N7028389",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/8d0735ae0c02.html",
-      "year": 2022,
-      "make": "Kia",
-      "model": "Soul EV EV",
-      "condition": "used",
-      "price": 24511.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 Kia Soul EX / Lease return/ ONE OWNER/ NO Accidents",
       "vin": "KNDJ33AUXN7824102",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/f3e026bb8b8c.html",
@@ -398,15 +281,24 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Mercedes-Benz GLA AMG GLA 45",
+      "name": "2022 Mercedes-Benz GLA 382 HP- AMG 45 VERY LOW MILEAGE/ BEAUTIFUL UNIT / NO ACCIDENTS",
       "vin": "W1N4N5DB6NJ410615",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/6fb693e50544.html",
       "year": 2022,
       "make": "Mercedes-Benz",
-      "model": "GLA",
+      "model": "GLA 382 HP- AMG 45 VERY LOW MILEAGE/ BEAUTIFUL UNIT / NO ACCIDENTS",
       "condition": "used",
-      "price": 45811.0,
+      "price": 42856.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Nissan Rogue S",
+      "vin": "5N1AT3AB5NC688785",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/09730923a310.html",
+      "year": 2022,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used"
     },
     {
       "name": "2022 Subaru Impreza AWD Touring/ VERY LOW MILEAGE / LOCAL VEHICLE / HEATED STEERING WHEEL",
@@ -442,6 +334,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 BMW X1 xDrive28i",
+      "vin": "WBX73EF05P5X56059",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/788cdcab26fb.html",
+      "year": 2023,
+      "make": "BMW",
+      "model": "X1",
+      "condition": "used",
+      "price": 29909.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 Hyundai Elantra PREFERRED / NO ACCIDENTS / BACK UP CAMERA",
       "vin": "KMHLM4AG6PU525955",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/f6462ed6e4d4.html",
@@ -464,58 +367,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Hyundai Santa Fe Hybrid Luxury - Low Kilometers - No Accidents",
-      "vin": "KM8S5DA18PU091798",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/cf1da720c7a4.html",
-      "year": 2023,
-      "make": "Hyundai",
-      "model": "Santa Fe Hybrid",
-      "condition": "used",
-      "price": 34211.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Kia Forte Sedan EX",
+      "name": "2023 Kia Forte Sedan EX/ local vehicle/ alloys/ back up camera/ heated seats",
       "vin": "3KPF34AD6PE623487",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/8861dfc4bb4e.html",
       "year": 2023,
       "make": "Kia",
-      "model": "Forte",
+      "model": "Forte Sedan EX/ local vehicle/ alloys/ back up camera/ heated seats",
       "condition": "used",
-      "price": 19911.0,
+      "price": 18155.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Kia Forte Sedan EX",
+      "name": "2023 Kia Forte Sedan EX / no accidents / back up camera/ alloys/ heated steering wheel",
       "vin": "3KPF34AD0PE689307",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/579e4f3a0f6b.html",
       "year": 2023,
       "make": "Kia",
       "model": "Forte",
       "condition": "used",
-      "price": 20411.0,
+      "price": 17751.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Kia Niro EV Premium",
+      "name": "2023 Kia Niro EV Premium / NO ACCIDENTS/ WIRELESS CHARGING",
       "vin": "KNDCR3L18P5040333",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/636c46649148.html",
       "year": 2023,
       "make": "Kia",
       "model": "Niro EV",
       "condition": "used",
-      "price": 31711.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Kia Rio Hatchback 5-Door LX+",
-      "vin": "3KPA25AD0PE567887",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/8caeffe12f16.html",
-      "year": 2023,
-      "make": "Kia",
-      "model": "Rio",
-      "condition": "used",
-      "price": 18211.0,
+      "price": 30999.0,
       "price_currency": "CAD"
     },
     {
@@ -552,40 +433,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Kia Soul EV EV Limited",
-      "vin": "KNDJ33A15P7030729",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/f4fae1dcf945.html",
-      "year": 2023,
-      "make": "Kia",
-      "model": "Soul EV EV",
-      "condition": "used",
-      "price": 28511.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Kia Soul EV EV Limited",
-      "vin": "KNDJ33A18P7029669",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/196b969e3426.html",
-      "year": 2023,
-      "make": "Kia",
-      "model": "Soul EV EV",
-      "condition": "used",
-      "price": 26511.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Kia Soul EV EV Premium",
       "vin": "KNDJ23A27P7029349",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/d2b747cfd6cd.html",
-      "year": 2023,
-      "make": "Kia",
-      "model": "Soul EV EV",
-      "condition": "used"
-    },
-    {
-      "name": "2023 Kia Soul EV EV Limited",
-      "vin": "KNDJ33A19P7031351",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/6807acde18cf.html",
       "year": 2023,
       "make": "Kia",
       "model": "Soul EV EV",
@@ -619,14 +469,47 @@
       "condition": "used"
     },
     {
-      "name": "2023 Kia Telluride X-Line ONE OWNER/ NO ACCIDENTS/ LEASE RETURNB/ 360 CAMERA / 2 SUNROOFS",
-      "vin": "5XYP5DGC7PG343951",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/d01d5375c9c6.html",
+      "name": "2023 Kia Soul EV EV LIMITED/ LONG RANGE/ LEASE RETURN/ FULLY LOADED",
+      "vin": "KNDJ33A11P7029674",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/c4fd210c2f9c.html",
       "year": 2023,
       "make": "Kia",
-      "model": "Telluride X-Line ONE OWNER/ NO ACCIDENTS/ LEASE RETURNB/ 360 CAMERA / 2 SUNROOFS",
+      "model": "Soul EV EV LIMITED/ LONG RANGE/ LEASE RETURN/ FULLY LOADED",
       "condition": "used",
-      "price": 37795.0,
+      "price": 25999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Kia Soul EV EV Limited",
+      "vin": "KNDJ33A15P7031315",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/3c9f1e3226d3.html",
+      "year": 2023,
+      "make": "Kia",
+      "model": "Soul EV EV",
+      "condition": "used",
+      "price": 25999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Kia Soul EV EV Limited",
+      "vin": "KNDJ33A10P7029424",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/cf07c0615c54.html",
+      "year": 2023,
+      "make": "Kia",
+      "model": "Soul EV EV",
+      "condition": "used",
+      "price": 24649.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Kia Sportage EX Premium",
+      "vin": "KNDPVCAF2P7054129",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/f789492cb43f.html",
+      "year": 2023,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "used",
+      "price": 25614.0,
       "price_currency": "CAD"
     },
     {
@@ -663,17 +546,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Cadillac Lyriq Tech",
-      "vin": "1GYKPMRL6RZ108909",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/1bbf2aad130c.html",
-      "year": 2024,
-      "make": "Cadillac",
-      "model": "Lyriq",
-      "condition": "used",
-      "price": 52911.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Honda Civic Sedan Touring/ LEATHER/ NAVIGATION / SUNROOF/ REMOTE STARTER",
       "vin": "2HGFE1F99RH002086",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/1696ee616217.html",
@@ -682,17 +554,6 @@
       "model": "Civic",
       "condition": "used",
       "price": 29911.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Honda CR-V Hybrid HYBRID TOURING/ NO ACCIDENTS/ FULLY LOADED",
-      "vin": "2HKRS6H90RH211819",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/eea3147e6fcc.html",
-      "year": 2024,
-      "make": "Honda",
-      "model": "CR-V Hybrid",
-      "condition": "used",
-      "price": 41911.0,
       "price_currency": "CAD"
     },
     {
@@ -707,39 +568,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Kia Seltos X-Line AWD / ONE OWNER/ ALLOYS/ BACK UP CAMERA",
-      "vin": "KNDETCA71R7648350",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/96ec0089039a.html",
-      "year": 2024,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "used",
-      "price": 30511.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Kia Sorento X-Pro - ONE OWNER - NO ACCIDENTS - LOCAL",
-      "vin": "5XYRKDJF6RG283328",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/8e9b5f3c783e.html",
-      "year": 2024,
-      "make": "Kia",
-      "model": "Sorento",
-      "condition": "used",
-      "price": 43895.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Kia Soul EX",
-      "vin": "KNDJ33AU3R7907635",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/b88d1c02d67c.html",
-      "year": 2024,
-      "make": "Kia",
-      "model": "Soul",
-      "condition": "used",
-      "price": 21911.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Kia Telluride X-Line / LOCAL VEHICLE / LEASE RETURN / NO ACCIDENTS / FULLY LOADED",
       "vin": "5XYP5DGC1RG455535",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/88ff075a44fc.html",
@@ -751,14 +579,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mazda CX-50 GS-L",
+      "name": "2024 Mazda CX-50 GS-L / VERY LOW MILEAGE/ NO ACCIDENTS",
       "vin": "7MMVABCM5RN204659",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/81eeeaa548d6.html",
       "year": 2024,
       "make": "Mazda",
       "model": "CX-50",
       "condition": "used",
-      "price": 34995.0,
+      "price": 34509.0,
       "price_currency": "CAD"
     },
     {
@@ -769,18 +597,7 @@
       "make": "Mitsubishi",
       "model": "Outlander PHEV PHEV",
       "condition": "used",
-      "price": 42595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Mitsubishi Outlander GT",
-      "vin": "JA4J4WA86RZ616885",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/7992b712b75e.html",
-      "year": 2024,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "used",
-      "price": 33911.0,
+      "price": 37999.0,
       "price_currency": "CAD"
     },
     {
@@ -806,25 +623,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Nissan Rogue PLATINUM/ LEASE RETURN/ LOCAL VEHICLE/ NO ACCIDENTS",
-      "vin": "JN8BT3DD5RW454936",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/065043b16760.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Rogue PLATINUM/ LEASE RETURN/ LOCAL VEHICLE/ NO ACCIDENTS",
-      "condition": "used",
-      "price": 31111.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Toyota Corolla Hybrid Hybrid SE AWD - LOW KM - No Accidents - Local",
-      "vin": "JTDBDMHE8R3015698",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/74c7ad61b81e.html",
+      "name": "2024 Toyota Corolla Cross L AWD/ BACK UP CAMERA/ HEATED SEATS",
+      "vin": "7MUAAABG3RV093940",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/4a3db43255a5.html",
       "year": 2024,
       "make": "Toyota",
-      "model": "Corolla Hybrid Hybrid",
+      "model": "Corolla Cross",
       "condition": "used",
-      "price": 32511.0,
+      "price": 29709.0,
       "price_currency": "CAD"
     },
     {
@@ -839,14 +645,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Volkswagen Jetta Sedan Trendline",
+      "name": "2024 Volkswagen Jetta Sedan Trendline/ no accidents/ alloys / back up camera/ heated seats",
       "vin": "3VWCM7BU5RM090375",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/72deed721ebc.html",
       "year": 2024,
       "make": "Volkswagen",
       "model": "Jetta",
       "condition": "used",
-      "price": 22411.0,
+      "price": 20999.0,
       "price_currency": "CAD"
     },
     {
@@ -869,17 +675,6 @@
       "model": "Malibu",
       "condition": "used",
       "price": 22211.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Honda Civic Sedan Hybrid Sport Touring",
-      "vin": "2HGFE4F80SH018854",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/2e1c498a3c3f.html",
-      "year": 2025,
-      "make": "Honda",
-      "model": "Civic Hybrid",
-      "condition": "used",
-      "price": 32911.0,
       "price_currency": "CAD"
     },
     {
@@ -957,17 +752,6 @@
       "model": "Venue",
       "condition": "used",
       "price": 21811.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Kia K4 EX",
-      "vin": "3KPFU4DE2SE102826",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/11275111483e.html",
-      "year": 2025,
-      "make": "Kia",
-      "model": "K4",
-      "condition": "used",
-      "price": 24711.0,
       "price_currency": "CAD"
     },
     {
@@ -1059,17 +843,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Nissan Kicks S / LOCAL VEHICLE / NO ACCIDENTS / LEASE RETURN",
-      "vin": "3N8AP6BA4SL388742",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/c25f12c8816e.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 23911.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 RAM ProMaster Cargo Van Tradesman",
       "vin": "3C6LRVAG0SE520163",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/289fbd15ec63.html",
@@ -1101,28 +874,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Toyota Corolla LE UPGRADE / NO ACCIDENTS/ LOCAL VEHICLE/ ALLOYS/ LEATHER STEERING WHEEL",
-      "vin": "5YFB4MDE7SP264285",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/1d9a8efa5b55.html",
-      "year": 2025,
-      "make": "Toyota",
-      "model": "Corolla",
-      "condition": "used",
-      "price": 24911.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Toyota Grand Highlander XLE AWD / 8 SEATS/ LEATHER, BACK UP CAMERA/",
-      "vin": "5TDAAAB55SS088463",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/f828db956e8a.html",
-      "year": 2025,
-      "make": "Toyota",
-      "model": "Grand Highlander",
-      "condition": "used",
-      "price": 55811.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Toyota Grand Highlander XLE AWD / LOCAL VEHICLE / NO ACCIDENTS",
       "vin": "5TDAAAB5XSS099300",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/930ee23651f2.html",
@@ -1134,17 +885,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Toyota RAV4 LE AWD",
-      "vin": "2T3B1RFV1SC541572",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/a4b83adf5101.html",
-      "year": 2025,
-      "make": "Toyota",
-      "model": "RAV4",
-      "condition": "used",
-      "price": 33511.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Toyota RAV4 XLE --  LIKE NEW",
       "vin": "2T3R1RFV3SW619881",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/0c2c1c85e4bb.html",
@@ -1153,17 +893,6 @@
       "model": "RAV4",
       "condition": "used",
       "price": 44995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Volkswagen Taos Comfortline",
-      "vin": "3VVUC7B29SM062076",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/13967731dc4c.html",
-      "year": 2025,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "used",
-      "price": 28411.0,
       "price_currency": "CAD"
     },
     {
@@ -1233,6 +962,94 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Kia Sorento Hybrid SX",
+      "vin": "KNDRHDJG8T5528332",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/a99d46976880.html",
+      "year": 2026,
+      "make": "Kia",
+      "model": "Sorento Hybrid",
+      "condition": "used",
+      "price": 50889.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Kia Sportage Hybrid DEMO SALE!!!   EX HYBRID AWD; ! SYNTHETIC LEATHER, HEATED SEATS/WHEEL, NAVIGATION, WIRELESS CHARGER, SMART KEY, REMOTE ST",
+      "vin": "KNDPVDDG0T7356510",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/da6dadf91b11.html",
+      "year": 2026,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "used",
+      "price": 41888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Kia Sportage Hybrid EX AWD; HYBRID!! SYNTHETIC LEATHER, HEATED SEATS/WHEEL, NAVIGATION, WIRELESS CHARGER, SMART KEY, REMOTE START, APPLE CARP",
+      "vin": "KNDPVDDGXT7379308",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/79f56eaddf2a.html",
+      "year": 2026,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "used",
+      "price": 41888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Kia Sportage Hybrid EX AWD; HYBRID!! SYNTHETIC LEATHER, HEATED SEATS/WHEEL, NAVIGATION, WIRELESS CHARGER, SMART KEY, REMOTE START, APPLE CARP",
+      "vin": "KNDPVDDG6T7356155",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/24cc8acac89f.html",
+      "year": 2026,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "used",
+      "price": 41888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Kia Sportage Hybrid EX PREMIUM AWD; HYBRID!! PANORAMIC SUNROOF, SYNTHETIC LEATHER, HEATED/COOLED SEATS, HEATED REAR SEATS, HEATED WHEEL, SMAR",
+      "vin": "KNDPVDDG6T7384702",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/37f708cd6d10.html",
+      "year": 2026,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "used",
+      "price": 44888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Kia Sportage Hybrid EX AWD; HYBRID!! SYNTHETIC LEATHER, HEATED SEATS/WHEEL, NAVIGATION, WIRELESS CHARGER, SMART KEY, REMOTE START, APPLE CARP",
+      "vin": "KNDPVDDG3T7403027",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/dbcb94947dbf.html",
+      "year": 2026,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "used",
+      "price": 42811.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Kia Sportage Hybrid EX AWD; HYBRID!! SYNTHETIC LEATHER, HEATED SEATS/WHEEL, NAVIGATION, WIRELESS CHARGER, SMART KEY, REMOTE START, APPLE CARP",
+      "vin": "KNDPVDDG7T7395224",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/40ad66467544.html",
+      "year": 2026,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "used",
+      "price": 42811.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Kia Sportage Plug-in Hybrid EX AWD; PLUG-IN HYBRID!! UP TO 55 KM EV RANGE!! HEATED SEATS/WHEEL, 12.3 DISPLAY, WIRELESS CHARGER, DUAL-ZONE CLIMATE, HE",
+      "vin": "KNDPVDDH5T7385042",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/286032329382.html",
+      "year": 2026,
+      "make": "Kia",
+      "model": "Sportage Plug-In Hybrid",
+      "condition": "used",
+      "price": 46888.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Kia Sportage EX",
       "vin": "KNDPVCDF0T7467723",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/4ba809d84e54.html",
@@ -1241,6 +1058,17 @@
       "model": "Sportage",
       "condition": "used",
       "price": 38411.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Kia Sportage LX AWD/ BACK UP CAMERA/ LOW MILEAGE",
+      "vin": "KNDPUCDF8T7475314",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/2d07b4d20e02.html",
+      "year": 2026,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "used",
+      "price": 32478.0,
       "price_currency": "CAD"
     },
     {
@@ -3321,6 +3149,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Mercedes-Benz GLE AMG PACK/ EXCLISUVE TRIM / HEADS UP / 360 CAMERA/ COOLED SEATS",
+      "vin": "4JGFB4FB5TB544339",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/54b5084234a8.html",
+      "year": 2026,
+      "make": "Mercedes-Benz",
+      "model": "GLE",
+      "condition": "used",
+      "price": 63909.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Nissan Kicks SV AWD NO ACCIDENTS",
       "vin": "3N8AP6CB7TL331492",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/233a28a9f556.html",
@@ -3328,40 +3167,7 @@
       "make": "Nissan",
       "model": "Kicks",
       "condition": "used",
-      "price": 29395.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Rogue SV Moonroof",
-      "vin": "JN8BT3BBXTW086973",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/2b0c5f83b415.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 29911.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Rogue SV Moonroof",
-      "vin": "JN8BT3BB2TW087972",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/76f6e913a733.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 29911.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 1500 REBEL / NO ACCIDENTS / LEATHER 4X4",
-      "vin": "1C6SRFLP7TN274403",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/2690d0d40b43.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "used",
-      "price": 61495.0,
+      "price": 26999.0,
       "price_currency": "CAD"
     },
     {
