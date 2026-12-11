@@ -1,7 +1,7 @@
 {
   "dealership": "Go Richmond Kia",
-  "generated_at": "2026-12-10T07:30:01",
-  "vehicle_count": 372,
+  "generated_at": "2026-12-11T01:51:21",
+  "vehicle_count": 374,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -136,6 +136,15 @@
       "condition": "used",
       "price": 22256.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Kia Soul EX",
+      "vin": "KNDJ33AU8M7781698",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/0b44fea062b1.html",
+      "year": 2021,
+      "make": "Kia",
+      "model": "Soul",
+      "condition": "used"
     },
     {
       "name": "2021 Nissan Rogue Platinum--RED ON BEIGE LEATHER- VERY RARE-- VERY LOW MILEAGE",
@@ -513,6 +522,15 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Kia Sportage LX",
+      "vin": "KNDPUCAF1P7191534",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/db17c264971a.html",
+      "year": 2023,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "used"
+    },
+    {
       "name": "2023 RAM 1500 Classic Crew Cab RAM CLASSIC / SLT  / NO ACCIDENTS",
       "vin": "3C6RR7LG2PG678826",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/1ce9ffbbf5ec.html",
@@ -535,15 +553,13 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Toyota Prius Prime XSE - Local / No Accidents / Dealer Serviced",
-      "vin": "JTDACACUXP3005599",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/d38bcb124bde.html",
-      "year": 2023,
-      "make": "Toyota",
-      "model": "Prius Prime",
-      "condition": "used",
-      "price": 34511.0,
-      "price_currency": "CAD"
+      "name": "2024 Cadillac Lyriq Sport",
+      "vin": "1GYKPVRL6RZ118054",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/e45352b42d3f.html",
+      "year": 2024,
+      "make": "Cadillac",
+      "model": "Lyriq",
+      "condition": "used"
     },
     {
       "name": "2024 Honda Civic Sedan Touring/ LEATHER/ NAVIGATION / SUNROOF/ REMOTE STARTER",
@@ -689,14 +705,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Elantra Preferred",
+      "name": "2025 Hyundai Elantra Preferred / no accidents/ local vehicle / alloys/ sunroof",
       "vin": "KMHLM4DG5SU970191",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/f26b21dced41.html",
       "year": 2025,
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "used",
-      "price": 26911.0,
+      "price": 21999.0,
       "price_currency": "CAD"
     },
     {
@@ -722,47 +738,47 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Venue Preferred",
+      "name": "2025 Hyundai Venue Preferred/ BACK UP CAMERA/ HEATED SEATS/ NO ACCIDENTS",
       "vin": "KMHRC8A38SU394568",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/0bf17a793bb9.html",
       "year": 2025,
       "make": "Hyundai",
-      "model": "Venue",
+      "model": "Venue Preferred/ BACK UP CAMERA/ HEATED SEATS/ NO ACCIDENTS",
       "condition": "used",
-      "price": 21311.0,
+      "price": 18384.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Venue Preferred",
+      "name": "2025 Hyundai Venue Preferred/ NO ACCIDENTS/ BACK UP CAMERA/ HEATED SEATS",
       "vin": "KMHRC8A3XSU387976",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/88ae3112934c.html",
       "year": 2025,
       "make": "Hyundai",
-      "model": "Venue",
+      "model": "Venue Preferred/ NO ACCIDENTS/ BACK UP CAMERA/ HEATED SEATS",
       "condition": "used",
-      "price": 21311.0,
+      "price": 18392.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Venue Preferred",
+      "name": "2025 Hyundai Venue Preferred / NO ACCIDENTS/ LOCAL VEHICLE/ BACK UP CAMERA",
       "vin": "KMHRC8A32SU352719",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/050410a91a50.html",
       "year": 2025,
       "make": "Hyundai",
       "model": "Venue",
       "condition": "used",
-      "price": 21811.0,
+      "price": 17999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Kia Niro Hybrid SX",
+      "name": "2025 Kia Niro Hybrid SX HYBRID / VERY LOW MILEAGE/ FULLY LOADED/ UP TO 900 KMS RANGE",
       "vin": "KNDCT3LE8S5308004",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/00239308604b.html",
       "year": 2025,
       "make": "Kia",
       "model": "Niro Hybrid",
       "condition": "used",
-      "price": 38811.0,
+      "price": 37209.0,
       "price_currency": "CAD"
     },
     {
@@ -777,14 +793,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Kia Seltos EX",
+      "name": "2025 Kia Seltos EX AWD/ LEATHER / HEATED STEERING WHEEL/ WIRELESS APPLE CARPLAY",
       "vin": "KNDEUCAAXS7791733",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/1f4b0704f328.html",
       "year": 2025,
       "make": "Kia",
       "model": "Seltos",
       "condition": "used",
-      "price": 27411.0,
+      "price": 24999.0,
       "price_currency": "CAD"
     },
     {
@@ -821,25 +837,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Nissan Kicks Play SV",
+      "name": "2025 Nissan Kicks Play SV/ ONE OWNER/ NO ACCIDENTS/ ALLOYS/ BVACK UP CAMERA",
       "vin": "3N1CP5CV3SL491444",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/38420b27b120.html",
       "year": 2025,
       "make": "Nissan",
-      "model": "Kicks",
+      "model": "Kicks Play SV/ ONE OWNER/ NO ACCIDENTS/ ALLOYS/ BVACK UP CAMERA",
       "condition": "used",
-      "price": 22811.0,
+      "price": 20449.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Nissan Kicks Play SV",
+      "name": "2025 Nissan Kicks Play SV/ NO ACCIDENTS/ HEATED SEATS/ BACK UP CAMERA/ GREAT ON GAS",
       "vin": "3N1CP5CV2SL480130",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/653951d871ab.html",
       "year": 2025,
       "make": "Nissan",
-      "model": "Kicks",
+      "model": "Kicks Play SV/ NO ACCIDENTS/ HEATED SEATS/ BACK UP CAMERA/ GREAT ON GAS",
       "condition": "used",
-      "price": 22311.0,
+      "price": 20355.0,
       "price_currency": "CAD"
     },
     {
@@ -863,14 +879,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Toyota Corolla Cross LE",
+      "name": "2025 Toyota Corolla Cross LE AWD/ NO ACCIDENTS/ BACK UP CAMERA",
       "vin": "7MUBAABG4SV147174",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/474019336bf8.html",
       "year": 2025,
       "make": "Toyota",
       "model": "Corolla Cross",
       "condition": "used",
-      "price": 39911.0,
+      "price": 33999.0,
       "price_currency": "CAD"
     },
     {
@@ -885,14 +901,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Toyota RAV4 XLE --  LIKE NEW",
+      "name": "2025 Toyota RAV4 XLE --  LIKE NEW / NO ACCIDENTS/ LOW MILEAGE",
       "vin": "2T3R1RFV3SW619881",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/0c2c1c85e4bb.html",
       "year": 2025,
       "make": "Toyota",
       "model": "RAV4",
       "condition": "used",
-      "price": 44995.0,
+      "price": 40999.0,
       "price_currency": "CAD"
     },
     {
@@ -929,36 +945,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Palisade Preferred Trend",
+      "name": "2026 Hyundai Palisade Preferred Trend / NO ACCIDENTS/ LEATHER/ SUNROOF/ 8 SEATS",
       "vin": "KM8RGES20TU098311",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/1800097631ca.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Palisade",
       "condition": "used",
-      "price": 50811.0,
+      "price": 48873.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Santa Fe Hybrid Preferred",
+      "name": "2026 Hyundai Santa Fe Hybrid Preferred HEV NO ACCIDENTS/ AWD/ 8 SEATS",
       "vin": "KM8P2DG17TU188331",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/d759b910dc87.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Santa Fe Hybrid",
       "condition": "used",
-      "price": 41811.0,
+      "price": 39159.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Seltos EX",
+      "name": "2026 Kia Seltos EX AWD/ LEATHER/ SUNROOF/ HEATED STEERING WHEEL/ WIRELESS APPLE CARPLAY",
       "vin": "KNDEUCAA7T7898806",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/6541e91dd962.html",
       "year": 2026,
       "make": "Kia",
-      "model": "Seltos",
+      "model": "Seltos EX AWD/ LEATHER/ SUNROOF/ HEATED STEERING WHEEL/ WIRELESS APPLE CARPLAY",
       "condition": "used",
-      "price": 29911.0,
+      "price": 27263.0,
       "price_currency": "CAD"
     },
     {
@@ -1050,14 +1066,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Sportage EX",
+      "name": "2026 Kia Sportage EX AWD / PANO ROOF / LEATHER",
       "vin": "KNDPVCDF0T7467723",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/4ba809d84e54.html",
       "year": 2026,
       "make": "Kia",
       "model": "Sportage",
       "condition": "used",
-      "price": 38411.0,
+      "price": 39997.0,
       "price_currency": "CAD"
     },
     {
@@ -2590,13 +2606,15 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mercedes-Benz CLA Coupe CLA 250",
+      "name": "2026 Mercedes-Benz CLA Coupe leather/ navigation / sunroof / back up camera",
       "vin": "W1K5J4HB1TN566276",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/460d2b5412b0.html",
       "year": 2026,
       "make": "Mercedes-Benz",
       "model": "CLA",
-      "condition": "used"
+      "condition": "used",
+      "price": 33106.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2026 Mercedes-Benz GLA GLA 250 / NO ACCIDENTS/ LOCAL VEHICLE FULLY LOADED",
