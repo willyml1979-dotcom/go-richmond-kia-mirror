@@ -1,7 +1,7 @@
 {
   "dealership": "Go Richmond Kia",
-  "generated_at": "2026-12-11T01:51:21",
-  "vehicle_count": 374,
+  "generated_at": "2026-12-11T02:23:47",
+  "vehicle_count": 371,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -352,6 +352,15 @@
       "condition": "used",
       "price": 29909.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Chevrolet Colorado 4WD Z71",
+      "vin": "1GCPTDEK3P1248075",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/new/e3d4bf39e071.html",
+      "year": 2023,
+      "make": "Chevrolet",
+      "model": "Colorado",
+      "condition": "new"
     },
     {
       "name": "2023 Hyundai Elantra PREFERRED / NO ACCIDENTS / BACK UP CAMERA",
@@ -804,17 +813,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Kia Sorento Plug-In Hybrid SX PHEV DEMO UNIT / MANAGER SPECIAL",
-      "vin": "KNDRMDJH5S5415540",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/new/2540dea7b8b4.html",
-      "year": 2025,
-      "make": "Kia",
-      "model": "Sorento Plug-In Hybrid",
-      "condition": "new",
-      "price": 54288.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Mazda CX-5 GX AWD / LOCAL VEHICLE/ NO ACCIDENTS",
       "vin": "JM3KFBBL3S0626811",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/used/60ec7b160214.html",
@@ -1139,7 +1137,7 @@
       "make": "Kia",
       "model": "Carnival",
       "condition": "new",
-      "price": 58630.0,
+      "price": 56811.0,
       "price_currency": "CAD"
     },
     {
@@ -1187,14 +1185,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia EV9 LAND PREMIUM AWD; FULLY ELECTRIC!! 99.8KWH BATTERY!! 6 PASSENGER, CAPTAIN CHAIRS, DUAL SUNROOF, MERI",
+      "name": "2026 Kia EV9 LAND PREMIUM AWD; FULLY ELECTRIC!! 99.8KWH BATTERY!! 6 PASSENGER, CAPTAIN CHAIRS, DUAL SUNROOF, MERIDIAN AUDIO, V2L, SURR",
       "vin": "KNDADFS55T6087898",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/new/7787b72b27b4.html",
       "year": 2026,
       "make": "Kia",
       "model": "EV9",
       "condition": "new",
-      "price": 78888.0,
+      "price": 78411.0,
       "price_currency": "CAD"
     },
     {
@@ -1495,14 +1493,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Niro EV WIND+ FWD; FULLY ELECTRIC!! HEAT PUMP!! SMART POWER LIFTGATE, WIRELESS CHARGER, POWER DRIVER SEAT, N",
+      "name": "2026 Kia Niro EV WIND+ FWD; FULLY ELECTRIC!! HEAT PUMP!! SMART POWER LIFTGATE, WIRELESS CHARGER, POWER DRIVER SEAT, NAVIGATION, APPLE CARP",
       "vin": "KNDCR3L10T5156703",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/new/42dba0236329.html",
       "year": 2026,
       "make": "Kia",
       "model": "Niro EV",
       "condition": "new",
-      "price": 41888.0,
+      "price": 39995.0,
       "price_currency": "CAD"
     },
     {
@@ -1616,14 +1614,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Niro EV WIND+ FWD; FULLY ELECTRIC!! HEAT PUMP!! SMART POWER LIFTGATE, WIRELESS CHARGER, POWER DRIVER SEAT, N",
+      "name": "2026 Kia Niro EV WIND+ FWD; FULLY ELECTRIC!! HEAT PUMP!! SMART POWER LIFTGATE, WIRELESS CHARGER, POWER DRIVER SEAT, NAVIGATION, APPLE CARP",
       "vin": "KNDCR3L1XT5161438",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/new/0bf586c1f5be.html",
       "year": 2026,
       "make": "Kia",
       "model": "Niro EV",
       "condition": "new",
-      "price": 41888.0,
+      "price": 39995.0,
       "price_currency": "CAD"
     },
     {
@@ -1693,17 +1691,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Niro Hybrid LX FWD; HYBRID!! 4.4L/100KM COMBINED!! HEATED SEATS, DUAL-ZONE CLIMATE, APPLE CARPLAY, ANDROID AUTO,",
-      "vin": "KNDCP3LEXT5383387",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/new/f5922ed03ef6.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro Hybrid",
-      "condition": "new",
-      "price": 33195.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Kia Seltos TURBOCHARGED!! LEATHER!! BOSE PREMIUM AUDIO!! HEATED & VENTILATED SEATS, HEATED STEERING WHEEL, SUNR",
       "vin": "KNDETCA77T7856188",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/new/a8799f22238b.html",
@@ -1737,25 +1724,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Seltos SX AWD; TURBOCHARGED!! LEATHER!! BOSE PREMIUM AUDIO!! HEATED & VENTILATED SEATS, HEATED STEERING WHE",
+      "name": "2026 Kia Seltos SX AWD; TURBOCHARGED!! LEATHER!! BOSE PREMIUM AUDIO!! HEATED & VENTILATED SEATS, HEATED STEERING WHEEL, SUNROOF, 10.25 TO",
       "vin": "KNDETCA73T7898874",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/new/860103019107.html",
       "year": 2026,
       "make": "Kia",
       "model": "Seltos",
       "condition": "new",
-      "price": 40811.0,
+      "price": 38578.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Seltos SX AWD; TURBOCHARGED!! LEATHER!! BOSE PREMIUM AUDIO!! HEATED & VENTILATED SEATS, HEATED STEERING WHE",
+      "name": "2026 Kia Seltos SX AWD; TURBOCHARGED!! LEATHER!! BOSE PREMIUM AUDIO!! HEATED & VENTILATED SEATS, HEATED STEERING WHEEL, SUNROOF, 10.25 TO",
       "vin": "KNDETCA78T7942741",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/new/20554adf3396.html",
       "year": 2026,
       "make": "Kia",
       "model": "Seltos",
       "condition": "new",
-      "price": 38991.0,
+      "price": 38578.0,
       "price_currency": "CAD"
     },
     {
@@ -1770,25 +1757,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Seltos SX TURBOCHARGED!! LEATHER!! BOSE PREMIUM AUDIO!! HEATED & VENTILATED SEATS, HEATED STEERING WHEEL, S",
+      "name": "2026 Kia Seltos SX TURBOCHARGED!! LEATHER!! BOSE PREMIUM AUDIO!! HEATED & VENTILATED SEATS, HEATED STEERING WHEEL, SUNROOF, 10.25 TOUCHSC",
       "vin": "KNDETCA72T7938281",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/new/b2fd78cf8972.html",
       "year": 2026,
       "make": "Kia",
       "model": "Seltos",
       "condition": "new",
-      "price": 40080.0,
+      "price": 38578.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Seltos SX TURBOCHARGED!! LEATHER!! BOSE PREMIUM AUDIO!! HEATED & VENTILATED SEATS, HEATED STEERING WHEEL, S",
+      "name": "2026 Kia Seltos SX TURBOCHARGED!! LEATHER!! BOSE PREMIUM AUDIO!! HEATED & VENTILATED SEATS, HEATED STEERING WHEEL, SUNROOF, 10.25 TOUCHSC",
       "vin": "KNDETCA72T7898588",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/new/6642da3ad443.html",
       "year": 2026,
       "make": "Kia",
       "model": "Seltos",
       "condition": "new",
-      "price": 40880.0,
+      "price": 38578.0,
       "price_currency": "CAD"
     },
     {
@@ -1898,7 +1885,7 @@
       "make": "Kia",
       "model": "Sorento Hybrid",
       "condition": "new",
-      "price": 48530.0,
+      "price": 47811.0,
       "price_currency": "CAD"
     },
     {
@@ -1968,17 +1955,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Sorento Hybrid MANAGER DEMO- HYBRID SX",
-      "vin": "KNDRHDJG7T5494691",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/new/a67d260f2638.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sorento Hybrid",
-      "condition": "new",
-      "price": 53995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Kia Sorento Plug-In Hybrid LX AWD; PLUG-IN HYBRID!! 55 KM EV RANGE!! 6 PASSENGER, HEATED SEATS, 12.3 DISPLAY, APPLE CARPLAY, AN",
       "vin": "KNDRKDJH1T5495149",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/new/c636c12154ea.html",
@@ -1990,14 +1966,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Sorento Plug-In Hybrid LX AWD; PLUG-IN HYBRID!! 55 KM EV RANGE!! 6 PASSENGER, HEATED SEATS, 12.3 DISPLAY, APPLE CARPLAY, AN",
+      "name": "2026 Kia Sorento Plug-In Hybrid LX AWD; PLUG-IN HYBRID!! 55 KM EV RANGE!! 6 PASSENGER, HEATED SEATS, 12.3 DISPLAY, APPLE CARPLAY, ANDROID AUTO, KIA CONNE",
       "vin": "KNDRKDJH0T5512328",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/new/923c974ae627.html",
       "year": 2026,
       "make": "Kia",
       "model": "Sorento Plug-In Hybrid",
       "condition": "new",
-      "price": 50830.0,
+      "price": 49998.0,
       "price_currency": "CAD"
     },
     {
@@ -2067,14 +2043,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Sportage EX AWD; PANORAMIC SUNROOF!! SYNTHETIC LEATHER!! HEATED SEATS/WHEEL, NAVIGATION, DUAL-ZONE CLIMATE, R",
+      "name": "2026 Kia Sportage EX AWD; PANORAMIC SUNROOF!! SYNTHETIC LEATHER!! HEATED SEATS/WHEEL, NAVIGATION, DUAL-ZONE CLIMATE, REMOTE START, WIRELESS",
       "vin": "KNDPVCDF7T7481229",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/new/605241a86630.html",
       "year": 2026,
       "make": "Kia",
       "model": "Sportage",
       "condition": "new",
-      "price": 40288.0,
+      "price": 41948.0,
       "price_currency": "CAD"
     },
     {
@@ -2100,14 +2076,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Sportage EX PREMIUM AWD; PANORAMIC SUNROOF!! VENTILATED SEATS!! HEATED REAR SEATS, SMART POWER LIFTGATE, MEMO",
+      "name": "2026 Kia Sportage EX PREMIUM AWD; PANORAMIC SUNROOF!! VENTILATED SEATS!! HEATED REAR SEATS, SMART POWER LIFTGATE, MEMORY SEAT, NAVIGATION,",
       "vin": "KNDPVCDF1T7486507",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/new/cf358e3b2dd9.html",
       "year": 2026,
       "make": "Kia",
       "model": "Sportage",
       "condition": "new",
-      "price": 42288.0,
+      "price": 43948.0,
       "price_currency": "CAD"
     },
     {
@@ -2133,25 +2109,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Sportage LX AWD; HEATED SEATS!! 12.3 DISPLAY, SMART KEY, LED LIGHTS, APPLE CARPLAY, ANDROID AUTO, BACKUP CAME",
+      "name": "2026 Kia Sportage LX AWD; HEATED SEATS!! 12.3 DISPLAY, SMART KEY, LED LIGHTS, APPLE CARPLAY, ANDROID AUTO, BACKUP CAMERA, SMART CRUISE, LAN",
       "vin": "KNDPUCDFXT7491188",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/new/0794357fbce3.html",
       "year": 2026,
       "make": "Kia",
       "model": "Sportage",
       "condition": "new",
-      "price": 33645.0,
+      "price": 36198.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Sportage X-LINE LIMITED AWD; TOP TRIM!! PANORAMIC SUNROOF!! HARMAN KARDON AUDIO, HEAD-UP DISPLAY, SURROUND VI",
+      "name": "2026 Kia Sportage X-LINE LIMITED AWD; TOP TRIM!! PANORAMIC SUNROOF!! HARMAN KARDON AUDIO, HEAD-UP DISPLAY, SURROUND VIEW CAMERA, BLIND VIEW",
       "vin": "KNDPXCDF4T7493767",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/new/ca90e6ab45d4.html",
       "year": 2026,
       "make": "Kia",
       "model": "Sportage",
       "condition": "new",
-      "price": 45995.0,
+      "price": 47598.0,
       "price_currency": "CAD"
     },
     {
@@ -2166,14 +2142,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Sportage EX PREMIUM AWD; PANORAMIC SUNROOF!! VENTILATED SEATS!! HEATED REAR SEATS, SMART POWER LIFTGATE, MEMO",
+      "name": "2026 Kia Sportage EX PREMIUM AWD; PANORAMIC SUNROOF!! VENTILATED SEATS!! HEATED REAR SEATS, SMART POWER LIFTGATE, MEMORY SEAT, NAVIGATION,",
       "vin": "KNDPVCDF2T7465682",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/new/9232d4bbd225.html",
       "year": 2026,
       "make": "Kia",
       "model": "Sportage",
       "condition": "new",
-      "price": 42795.0,
+      "price": 43948.0,
       "price_currency": "CAD"
     },
     {
@@ -2471,17 +2447,6 @@
       "model": "Sportage",
       "condition": "new",
       "price": 40595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Sportage X-LINE LIMITED AWD; TOP TRIM!! PANORAMIC SUNROOF!! HARMAN KARDON AUDIO, HEAD-UP DISPLAY, SURROUND VI",
-      "vin": "KNDPXCDF3T7534759",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-kia-mirror/new/84a262f015d0.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 46911.0,
       "price_currency": "CAD"
     },
     {
